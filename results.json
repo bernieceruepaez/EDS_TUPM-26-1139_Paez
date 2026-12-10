@@ -1,0 +1,201 @@
+{
+  "total": 274,
+  "retained": 274,
+  "missing": 0,
+  "duplicates": 0,
+  "failures": 0,
+  "count": 274,
+  "subset": "SA01",
+  "stats": {
+    "x": {
+      "count": 274,
+      "mean": 1.819514098540146,
+      "median": 1.6250930000000001,
+      "std": 1.7586963827215139,
+      "variance": 3.0930129665977373,
+      "IQR": 0.6453720000000001,
+      "skewness": 7.552384053701154,
+      "outliers": 17
+    },
+    "y": {
+      "count": 274,
+      "mean": 79.52547321897809,
+      "median": 67.724252,
+      "std": 157.823998462679,
+      "variance": 24908.4144907477,
+      "IQR": 74.46704975,
+      "skewness": 8.756674842161438,
+      "outliers": 11
+    }
+  },
+  "correlation": 0.8733137703416016,
+  "groups": {
+    "ADL": {
+      "x": {
+        "count": 199,
+        "mean": 1.675815798994975,
+        "median": 1.643046,
+        "std": 0.6274310246657886,
+        "variance": 0.39366969071316144,
+        "IQR": 0.7325720000000002,
+        "skewness": 1.597288019803075,
+        "outliers": 12
+      },
+      "y": {
+        "count": 199,
+        "mean": 63.75663832663316,
+        "median": 68.358857,
+        "std": 46.330493845386336,
+        "variance": 2146.514659957381,
+        "IQR": 67.351342,
+        "skewness": 0.8363308142569826,
+        "outliers": 2
+      }
+    },
+    "Fall": {
+      "x": {
+        "count": 75,
+        "mean": 2.200793586666667,
+        "median": 1.558266,
+        "std": 3.186614098317053,
+        "variance": 10.154509411593004,
+        "IQR": 0.5761875000000001,
+        "skewness": 4.387929289605553,
+        "outliers": 5
+      },
+      "y": {
+        "count": 75,
+        "mean": 121.36544846666666,
+        "median": 64.986278,
+        "std": 289.3191194724092,
+        "variance": 83705.55289229022,
+        "IQR": 83.275477,
+        "skewness": 4.902032144737156,
+        "outliers": 9
+      }
+    }
+  },
+  "seconds": 0.551,
+  "preview": [
+    {
+      "x": 1.505301,
+      "y": 61.501696,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 0.0
+    },
+    {
+      "x": 1.686817,
+      "y": 77.213308,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 1.0
+    },
+    {
+      "x": 1.598864,
+      "y": 61.102289,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 2.0
+    },
+    {
+      "x": 1.388703,
+      "y": 77.614763,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 3.0
+    },
+    {
+      "x": 1.441374,
+      "y": 67.388147,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 4.0
+    },
+    {
+      "x": 1.53752,
+      "y": 49.568476,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 5.0
+    },
+    {
+      "x": 1.704674,
+      "y": 56.398928,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 6.0
+    },
+    {
+      "x": 1.442607,
+      "y": 65.202175,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 7.0
+    },
+    {
+      "x": 1.58485,
+      "y": 63.957563,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 8.0
+    },
+    {
+      "x": 1.669743,
+      "y": 61.563691,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 9.0
+    },
+    {
+      "x": 1.560727,
+      "y": 55.759849,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 10.0
+    },
+    {
+      "x": 1.616796,
+      "y": 62.721961,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 11.0
+    },
+    {
+      "x": 1.436024,
+      "y": 51.051813,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 12.0
+    },
+    {
+      "x": 1.543231,
+      "y": 58.35743,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 13.0
+    },
+    {
+      "x": 1.425433,
+      "y": 56.853421,
+      "group": "ADL",
+      "subset": "SA01",
+      "trial": "D01_SA01_R01",
+      "window_start_s": 14.0
+    }
+  ]
+}

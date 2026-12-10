@@ -1,1 +1,8 @@
-# engineering-analytics
+# BIO-04 — Statistical Analysis of Wearable Sensor Data for Fall Detection
+Student: Paez, TUPM-26-1139. SisFall, Universidad de Antioquia, Sucerquia et al. (2017). Source: https://doi.org/10.3390/s17010198. License and instructor approval must be confirmed before public redistribution. This private submission draft includes the derived CSV, not original raw recordings. Obtain original recordings from the dataset provider; select SA01, D01 R01, D06 R02–R05 and F01 R01–R05. Derived variables are peak acceleration magnitude (g) and peak angular velocity (degrees/s), summarized in one-second windows. Groups ADL and Fall.
+
+## Setup
+Python 3: `python -m venv .venv`, activate the environment, then `python -m pip install -r requirements.txt`. Optionally set SECRET_KEY in the environment; otherwise the app generates a local secret. Run `python app.py` and open http://127.0.0.1:5000. SQLite initializes automatically. Register a new account, sign in, and upload data/SisFall_BIO04_SA01.csv with subset SA01. Enter BIO-04, research title, source and units as above. Click Run analysis. Play and pause both animations. Download cleaned CSV and JSON from the dashboard. Log out and verify dashboard requires login.
+
+## Implementation
+Activity 10-style Flask, Jinja, Flask-WTF, SQLAlchemy and Flask-Login foundation; analysis.py adds filtering, cleaning, descriptive statistics, group comparison, Pearson correlation and graphs. Original student Activity 10 source was not supplied for verification. Exported results are in outputs; in-app outputs are regenerated per account and served through protected routes. No private account records or secrets are included. One subject only; windows are not independent participants; no validated detection classifier. Export generation was tested, but fresh installation and browser playback still need verification.
